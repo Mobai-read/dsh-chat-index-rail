@@ -115,6 +115,7 @@ npm install dsh-chat-index-rail
 
 ## 更新日志 / Changelog
 
+- **v0.1.1** — 元数据补全：`package.json` 增加 `repository` / `homepage` / `bugs` 字段，npm 页面可直达 GitHub 仓库
 - **v0.1.0** — 初始版本 / initial release
   - 两级预览（15 / 40 字）、点击定位、滚动高亮 / two-stage preview (15/40), click-to-jump, scroll highlight
   - 修复：tip 索引越界渲染崩溃（列表收缩/清空时剪除悬停提示）/ fix: stale tooltip index no longer crashes render

@@ -1,6 +1,6 @@
 {
   "name": "dsh-chat-index-rail",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "对话右侧悬浮\"输入目录\"：每条用户输入一根横条，悬停预览前 15 字（移入气泡展开到 40 字），点击平滑定位到对应消息，滚动时当前横条高亮。",
   "keywords": [
     "deepseek-harness",
@@ -14,6 +14,14 @@
   "license": "MIT",
   "type": "module",
   "main": "lib/index.js",
+  "homepage": "https://github.com/Mobai-read/dsh-chat-index-rail#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mobai-read/dsh-chat-index-rail.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mobai-read/dsh-chat-index-rail/issues"
+  },
   "exports": {
     ".": {
       "default": "./lib/index.js"
