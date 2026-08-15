@@ -1,0 +1,5 @@
+# dsh-chat-index-rail bundle patch: mounts the plugin into a profile layer stack.
+# 用户可在 profile 的 cordis.patch.yml 里用同 id 覆盖配置。
+- insert:
+    - id: chat-index-rail
+      name: dsh-chat-index-rail
